@@ -1,0 +1,46 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# Build artifacts
+*.app
+*.dSYM/
+*.dSYM.zip
+
+# Temporary files
+dist/
+build/
+*.swp
+*~
+
+# Icon files
+AppIcon.iconset/
+*.icns
+
+# Test files
+test_*.json
+test_*.swift
+test_*.sh
+
+# Documentation (if not needed)
+*.md
+!README.md
+!CONTRIBUTING.md
+!CHANGELOG.md
+!LICENSE
